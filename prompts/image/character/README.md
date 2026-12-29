@@ -49,3 +49,50 @@ High-resolution vertical character concept poster with a luxurious pink and whit
 - ⚠️ Profile text panels garble — keep panels text-free and typeset in post
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts Case 368 by @iamaiistudio (CC0 repo), https://x.com/iamaiistudio/status/2065118633198829601
+
+## Kawaii character and animal companion · 治愈系角色与动物伙伴
+
+- ID: `character-kawaii-companion-001` · Status: verified · Aspect: 4:5
+
+![Kawaii character and animal companion](../../../images/image/character/character-kawaii-companion-001.jpg)
+
+```
+Cute minimalist pastel doodle illustration, kawaii character with oversized sweater wide pants sneakers and glasses standing side by side with an adorable {animal} companion, modern Japanese stationery art and children's picture book style, clean vector linework, soft cream background, muted pastel palette of pink blue mint lavender and yellow, simple geometric shapes, tiny confetti dots, cozy seaside boardwalk background, flat illustration, no text
+```
+
+Variables: {animal}
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Swap the animal freely; keep palette words fixed for series consistency
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 377 by @Taaruk_ (CC0 repo)
+
+## Cozy lifestyle sticker grid, same character · 治愈日常贴纸九宫格
+
+- ID: `character-sticker-grid-001` · Status: verified · Aspect: 1:1
+
+![Cozy lifestyle sticker grid, same character](../../../images/image/character/character-sticker-grid-001.jpg)
+
+```
+3x3 grid collage of 9 illustrated sticker-style panels, all featuring the same young woman with curly brown hair in a messy bun, soft anime-inspired illustration, warm pastel palette of blush pink cream warm brown and soft teal, white background per panel with sparkle and heart decorations, each panel a different cozy activity: cooking in a kitchen, reading in a chair with a blanket and coffee, watering plants, baking, knitting, journaling, playing with a cat, drinking tea by a window, sleeping with a plush toy, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ List all 9 activities explicitly or panels repeat
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 360 by @RuzainaMeer (CC0 repo)
+
+## Grayscale dance movement reference sheet · 灰度舞蹈动作参考表
+
+- ID: `character-dance-sheet-001` · Status: verified · Aspect: 1:1
+
+![Grayscale dance movement reference sheet](../../../images/image/character/character-dance-sheet-001.jpg)
+
+```
+Monochromatic grayscale illustration, 3D-rendered character, clean instructional reference sheet, white background, comic-style cell grid layout, technical diagram aesthetic, 4x4 grid of 16 panels separated by thin black border lines, same young female dancer with athletic build and ponytail in crop top baggy pants and sneakers in every panel, each panel a different full-body dance pose, no text, no numbers
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Number badges garble; add numbering in post
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 130 by @Ciri_ai (CC0 repo)
