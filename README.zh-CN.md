@@ -20,7 +20,7 @@
 
 ## 🖼️ 图片提示词
 
-28 条风格、7 个商业场景分类，全部实测验证并带我们自己生成的效果图（GPT Image 2 via Kolbo，每张 8 积分）。
+48 条风格、7 个商业场景分类，全部实测验证并带我们自己生成的效果图（GPT Image 2 via Kolbo，每张 8 积分）。
 
 - 🛍️ [电商与产品图](prompts/image/ecommerce/)
 - 📱 [UGC 真人感](prompts/image/ugc-realism/)
