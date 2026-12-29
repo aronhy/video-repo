@@ -80,3 +80,48 @@ Cinematic side-profile portrait of a rugged man with a tied-back bun and full be
 - ⚠️ Holographic UI invites fake text; keep it abstract
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts Case 29 by @iamsofiaijaz (CC0 repo), https://x.com/iamsofiaijaz/status/2047882171336253928
+
+## Rainy bus stop cinematic portrait · 雨夜公交站电影人像
+
+- ID: `portrait-rainy-bus-stop-001` · Status: verified · Aspect: 9:16
+
+![Rainy bus stop cinematic portrait](../../../images/image/portrait/portrait-rainy-bus-stop-001.jpg)
+
+```
+Cinematic nighttime photo of a young woman sitting alone on a wet bus stop bench eating a burger, red jacket and tan corduroy pants, rain-soaked street with orange bokeh city lights reflecting on the ground, neon tube light overhead, moody dark atmospheric street photography, photorealistic, no readable text on signs
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Reference-photo phrasing removed; describe the subject fully for text-to-image
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 103 by @harboriis (CC0 repo)
+
+## Dreamy underwater portrait with translucent fish · 水下梦幻人像透明鱼群
+
+- ID: `portrait-underwater-fish-001` · Status: verified · Aspect: 9:16
+
+![Dreamy underwater portrait with translucent fish](../../../images/image/portrait/portrait-underwater-fish-001.jpg)
+
+```
+Dreamy surreal portrait of a young woman in a liquid-like ethereal underwater space, mid-thigh up, flowing sleeveless white dress dissolving into translucent water and shimmering fragments, long dark brown hair streaming sideways as if suspended in water, serene expression, surrounded by about 30 small translucent fish, some striped and some pale silvery white, swimming at multiple depths across foreground midground and background, soft caustic light, photorealistic with painterly glow
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Exact fish counts are approximate; 'about 30' reads better than a hard number
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 99 by @kotobukigraphic (CC0 repo)
+
+## Origami paper art portrait · 折纸艺术人像
+
+- ID: `portrait-origami-001` · Status: verified · Aspect: 4:5
+
+![Origami paper art portrait](../../../images/image/portrait/portrait-origami-001.jpg)
+
+```
+Ultra-detailed origami paper art portrait of a young woman, entirely crafted from meticulously folded paper layers and intricate geometric origami shapes, realistic paper texture with visible creases and handcrafted folds defining a low-poly facial structure, elegant Japanese-inspired aesthetic, layered paper background with delicate cherry blossoms, stylized mountains and sun motifs, luxurious gold black cream and white palette, dramatic cinematic studio lighting with realistic shadows, handcrafted paper sculpture, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Remove jersey/brand elements from the source prompt; paper texture words carry the style
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 61 by @Inshrah_ali_ (CC0 repo)
