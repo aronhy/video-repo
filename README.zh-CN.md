@@ -13,6 +13,11 @@
 
 > **创始赞助位开放中——$99/月，限 1 家。** 您的 AI 图片/视频工具或 API 出现在仓库顶部横幅 + 画廊站 + 每月 1 条 X 帖。标准赞助 Logo $49/月（限 4 家）。详见 [SPONSORS.md](SPONSORS.md)，或邮件 houyu0729@gmail.com。
 
+## 🔗 我们在用的工具（联盟链接）
+
+- **[Kolbo.AI](https://app.kolbo.ai/?via=aronhouyu)**——本仓库提示词的实测平台（GPT Image 2 效果图、Kling 视频草稿）。通过链接注册，优惠码 `ARONHOUYU`。
+  _联盟链接：我们可能获得积分或佣金，你无需额外付费。_
+
 ## 🎬 视频提示词
 
 - [动漫打斗](prompts/video/anime-fight/)：红巨人森林之战——88 秒爆款动漫打斗复刻，Kling 4.5，草稿 120 积分/15 秒
