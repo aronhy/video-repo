@@ -20,7 +20,7 @@
 
 ## 🖼️ 图片提示词
 
-28 条风格、7 个商业场景分类，其中 10 条已实测验证并带我们自己生成的效果图（GPT Image 2 via Kolbo，每张 8 积分），18 条为生产经验种子条目。
+28 条风格、7 个商业场景分类，全部实测验证并带我们自己生成的效果图（GPT Image 2 via Kolbo，每张 8 积分）。
 
 - 🛍️ [电商与产品图](prompts/image/ecommerce/)
 - 📱 [UGC 真人感](prompts/image/ugc-realism/)
@@ -30,7 +30,7 @@
 - 👤 [角色一致性](prompts/image/character/)
 - 📷 [人像写真](prompts/image/portrait/)
 
-`verified` = 效果图由我们用所列提示词原样生成；公开来源提示词经改写并署名原作者，不复用原图。`seed` = 来自生产经验，效果图验证进行中。
+`verified` = 效果图由我们用所列提示词原样生成；公开来源提示词经改写并署名原作者，不复用原图。
 
 原始数据 [`data/image-styles.json`](data/image-styles.json)，画廊站 [`site/`](site/index.html)，投稿规则见 [CONTRIBUTING.md](CONTRIBUTING.md)（只收实测）。
 
