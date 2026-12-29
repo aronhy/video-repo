@@ -34,7 +34,7 @@ sheet; watermark platform + aronhouyu)
 
 ## 🖼️ Image prompts
 
-28 styles across 7 commercial scenes — all verified with our own generated
+48 styles across 7 commercial scenes — all verified with our own generated
 previews (GPT Image 2 via Kolbo, 8 credits each), distilled from
 production work. Browse the [gallery](site/index.html) or by category:
 
