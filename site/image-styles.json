@@ -879,8 +879,576 @@
    ],
    "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts Case 368 by @iamaiistudio (CC0 repo), https://x.com/iamaiistudio/status/2065118633198829601",
    "run_with": []
+  },
+  {
+   "id": "ecommerce-luxury-watch-beam-001",
+   "title": "Luxury watch emerging from darkness",
+   "title_zh": "奢华腕表暗夜光束",
+   "category": "ecommerce",
+   "status": "verified",
+   "preview": "images/image/ecommerce/ecommerce-luxury-watch-beam-001.jpg",
+   "prompt": "Luxury {product} emerging from darkness, extreme macro detail, golden sparks and floating particles around it, dramatic light streaks reflecting across the surface, slow-motion water splash frozen in midair, cinematic black-and-gold environment, premium commercial lighting, ultra-realistic reflections, product hero shot, photorealistic, no text, no logo",
+   "variables": [
+    "{product}"
+   ],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Video-style verbs (camera circles, assembling) confuse still generation — keep static descriptors"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ad-creative Case 30 by @meng_dagg695 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ecommerce-miniature-diorama-001",
+   "title": "Miniature workers diorama product ad",
+   "title_zh": "微缩小人施工产品广告",
+   "category": "ecommerce",
+   "status": "verified",
+   "preview": "images/image/ecommerce/ecommerce-miniature-diorama-001.jpg",
+   "prompt": "Hyper-realistic miniature diorama product advertisement featuring an oversized {product} on a circular platform, tiny figurine construction workers in yellow coveralls and white hard hats climbing scaffolding around it, painting it with rollers, operating a small tower crane, unloading a miniature flatbed truck, metal scaffolding, orange traffic cones, wooden barricades, warm beige and cream palette, studio lighting, plain unbranded label, no text",
+   "variables": [
+    "{product}"
+   ],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Brand label text garbles at miniature scale — plain label, add type in post"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 1 by @Strength04_X (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ugc-mirror-selfie-001",
+   "title": "Mirror selfie, golden hour bedroom",
+   "title_zh": "卧室镜面自拍黄金时刻",
+   "category": "ugc-realism",
+   "status": "verified",
+   "preview": "images/image/ugc-realism/ugc-mirror-selfie-001.jpg",
+   "prompt": "Mirror selfie of a young woman in her mid-20s with realistic skin texture sitting on a cozy slightly messy bed, holding a smartphone up to the mirror, casual grey loungewear, soft golden-hour light from a side window, warm moody atmosphere, 35mm lens look, sharp focus on the subject in the mirror, blurred background bokeh, photorealistic phone photo, no text, no watermark",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Check the phone and hands in the mirror — extra fingers hide there"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 5 by @Shinning1010 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ugc-candid-bedroom-selfie-001",
+   "title": "Candid bedroom selfie, fairy lights",
+   "title_zh": "卧室随手自拍串灯背景",
+   "category": "ugc-realism",
+   "status": "verified",
+   "preview": "images/image/ugc-realism/ugc-candid-bedroom-selfie-001.jpg",
+   "prompt": "Candid selfie of a young woman with shoulder-length honey-blonde hair, green-grey eyes, rosy cheeks, natural no-makeup look, wearing a light grey hoodie, looking slightly off-camera with a relaxed expression, cozy bedroom behind with warm fairy lights on a pink wall, unmade bed with tan bedding, small white desk with stacked books, soft warm ambient light, photorealistic casual phone photo",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "'No-makeup makeup' phrasing keeps it candid; 'beautiful' pushes it polished"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 26 by @charliejhills (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ugc-handwritten-notebook-001",
+   "title": "Amateur photo of handwritten notebook",
+   "title_zh": "手写笔记本随手拍",
+   "category": "ugc-realism",
+   "status": "verified",
+   "preview": "images/image/ugc-realism/ugc-handwritten-notebook-001.jpg",
+   "prompt": "Amateur phone photo of an open notebook lying flat on a desk, filled with casual slightly messy handwritten notes in black ballpoint pen, natural imperfections, crossed-out words, underlined headings, shot from slightly above, natural daylight from a window, no flash, casual desk setting with a coffee cup at the edge, photorealistic",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Handwriting will be illegible scribble — that's the authentic look; don't ask for readable text"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 3 by @patrickassale (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "anime-mecha-pilot-001",
+   "title": "Mecha pilot key visual, sea platform",
+   "title_zh": "机甲驾驶员海上平台主视觉",
+   "category": "anime-action",
+   "status": "verified",
+   "preview": "images/image/anime-action/anime-mecha-pilot-001.jpg",
+   "prompt": "Anime key visual of an adult woman mecha pilot, pale skin smudged with soot and salt spray, sharp amber eyes with glowing HUD reticles, waist-length ash-white hair in a high ponytail whipping in sea wind, matte gunmetal exoskeleton armor on shoulders forearms and shins, exposed hydraulic pistons at joints, glowing cyan coolant lines, oversized oil-stained hangar jacket half slipping off one shoulder, massive rail cannon resting on her shoulder, standing on the rusted edge of a tilted steel platform over dark water, dramatic overcast light, detailed cel shading",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Specify adult pilot; armor detail density needs a vertical canvas"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 364 by @old_pgmrs_will (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "anime-90s-rebel-001",
+   "title": "1990s anime rebel portrait",
+   "title_zh": "90 年代动漫叛逆青年",
+   "category": "anime-action",
+   "status": "verified",
+   "preview": "images/image/anime-action/anime-90s-rebel-001.jpg",
+   "prompt": "1990s anime illustration portrait of a confident young man with sharp features and tousled dark hair, strong-willed slightly rebellious expression, muted slightly desaturated palette of classic cel animation, visible cel shading with hard shadow shapes, plain teal background, retro anime keyframe aesthetic, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Muted desaturated palette is what sells the era; saturated colors read modern"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 361 by @oggii_0 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "anime-dance-combat-sheet-001",
+   "title": "16-pose dance combat reference sheet",
+   "title_zh": "16 姿势舞斗参考表",
+   "category": "anime-action",
+   "status": "verified",
+   "preview": "images/image/anime-action/anime-dance-combat-sheet-001.jpg",
+   "prompt": "Pose reference sheet, 4x4 grid of 16 panels, same young adult female dancer in every panel — black high ponytail, white cropped athletic top, baggy purple jogger pants, white chunky sneakers, purple wristbands — each panel a different hip-hop dance and combat-ready pose, full-body framing, clean even studio lighting, plain light grey seamless backdrop, thin black panel borders, no text, no numbers",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "1:1",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Numbers and captions garble in grids — ask for no text and label in post",
+    "Same outfit description repeated locks identity across panels"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 133 by @ExquisitMe (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "game-gacha-screen-001",
+   "title": "Japanese gacha game summon screen",
+   "title_zh": "日式抽卡游戏召唤画面",
+   "category": "game-style",
+   "status": "verified",
+   "preview": "images/image/game-style/game-gacha-screen-001.jpg",
+   "prompt": "Mobile gacha game summon screen illustration, a radiant five-star character reveal moment — original anime heroine in ornate white and gold armor emerging from a burst of golden light and floating crystals, dramatic rays, sparkling particle effects, ornate fantasy frame border, vibrant saturated colors, polished Japanese mobile game art style, no text, no UI buttons, no logo",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "UI text and buttons garble — generate the key art clean and build UI in post"
+   ],
+   "source": "Adapted and expanded from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 35 by @the_wheel_2024 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "game-pixel-concept-board-001",
+   "title": "Pixel game concept board",
+   "title_zh": "像素游戏概念板",
+   "category": "game-style",
+   "status": "verified",
+   "preview": "images/image/game-style/game-pixel-concept-board-001.jpg",
+   "prompt": "Pixel-art game concept board for a cozy farming life-sim game: central scene overview of a pixel village with farm, river and market, character sprite three-view turnarounds arranged around the edges, close-up scene details along the bottom, crisp pixels, no anti-aliasing, warm 16-bit palette, clean presentation layout, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "16:9",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Keep it an original game concept; named TV/franchise themes pull copyrighted designs"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 15 by @sciencedegens (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-west-lake-001",
+   "title": "West Lake travel poster, ink and color",
+   "title_zh": "西湖旅行海报水墨设色",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-west-lake-001.jpg",
+   "prompt": "Travel poster illustration of West Lake in Hangzhou, Broken Bridge and Leifeng Pagoda across misty water, willow branches framing the foreground, lotus leaves on the lake, soft ink-wash mountains layered in the distance, gentle spring palette of pale green and warm gold, elegant Chinese poster composition with generous sky negative space at top for title text, no text, no calligraphy",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "3:4",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "One-line prompts under-specify; name the landmarks and reserve title space"
+   ],
+   "source": "Adapted and expanded from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 63 by @BNBOKBt5 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-city-food-map-001",
+   "title": "Illustrated city food map",
+   "title_zh": "城市美食地图插画",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-city-food-map-001.jpg",
+   "prompt": "Illustrated map infographic, watercolor and ink hand-drawn illustration on vintage parchment, a whimsical city map with yellow roads, blue river, green park areas, six illustrated landmark buildings and local food stalls with oversized dishes, a cartoon red chili pepper mascot wearing sunglasses giving a thumbs up, border of green leaves and red chili peppers, textured beige parchment background, no text, no labels",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "3:4",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Map labels garble — generate unlabeled and typeset the real names in post"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 110 by @mm_zzm44854 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-peacock-botanical-001",
+   "title": "Peacock botanical vintage art print",
+   "title_zh": "孔雀植物复古装饰画",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-peacock-botanical-001.jpg",
+   "prompt": "Symmetrical decorative art print featuring two elegant blue peacocks with detailed feather patterns facing each other, surrounded by blue floral elements and intricate vintage botanical ornament, soft beige background, classical floral decor style, rich navy and sky blue details, fine linework, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "3:2",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Say symmetrical twice in spirit: facing each other + symmetrical design"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 194 by @dotey (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-wildlife-infographic-001",
+   "title": "Endangered animal infographic poster",
+   "title_zh": "濒危动物信息图海报",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-wildlife-infographic-001.jpg",
+   "prompt": "Visually rich infographic poster about a snow leopard, photorealistic animal as the main focal point in the center, surrounded by annotated diagram panels, structured callout shapes and icon rows suggesting habitat diet and traits, bold graphic design with color blocking and layered shapes, clean off-white background, dense information layout, professional editorial design, all label areas left blank with no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "3:4",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Generated infographic text is fake — blank label areas, real copy in post",
+    "Even with blank-label instruction, tiny fake text appears in side panels — crop or cover panels when typesetting"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 190 by @iamaiistudio (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "character-kawaii-companion-001",
+   "title": "Kawaii character and animal companion",
+   "title_zh": "治愈系角色与动物伙伴",
+   "category": "character",
+   "status": "verified",
+   "preview": "images/image/character/character-kawaii-companion-001.jpg",
+   "prompt": "Cute minimalist pastel doodle illustration, kawaii character with oversized sweater wide pants sneakers and glasses standing side by side with an adorable {animal} companion, modern Japanese stationery art and children's picture book style, clean vector linework, soft cream background, muted pastel palette of pink blue mint lavender and yellow, simple geometric shapes, tiny confetti dots, cozy seaside boardwalk background, flat illustration, no text",
+   "variables": [
+    "{animal}"
+   ],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Swap the animal freely; keep palette words fixed for series consistency"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 377 by @Taaruk_ (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "character-sticker-grid-001",
+   "title": "Cozy lifestyle sticker grid, same character",
+   "title_zh": "治愈日常贴纸九宫格",
+   "category": "character",
+   "status": "verified",
+   "preview": "images/image/character/character-sticker-grid-001.jpg",
+   "prompt": "3x3 grid collage of 9 illustrated sticker-style panels, all featuring the same young woman with curly brown hair in a messy bun, soft anime-inspired illustration, warm pastel palette of blush pink cream warm brown and soft teal, white background per panel with sparkle and heart decorations, each panel a different cozy activity: cooking in a kitchen, reading in a chair with a blanket and coffee, watering plants, baking, knitting, journaling, playing with a cat, drinking tea by a window, sleeping with a plush toy, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "1:1",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "List all 9 activities explicitly or panels repeat"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 360 by @RuzainaMeer (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "character-dance-sheet-001",
+   "title": "Grayscale dance movement reference sheet",
+   "title_zh": "灰度舞蹈动作参考表",
+   "category": "character",
+   "status": "verified",
+   "preview": "images/image/character/character-dance-sheet-001.jpg",
+   "prompt": "Monochromatic grayscale illustration, 3D-rendered character, clean instructional reference sheet, white background, comic-style cell grid layout, technical diagram aesthetic, 4x4 grid of 16 panels separated by thin black border lines, same young female dancer with athletic build and ponytail in crop top baggy pants and sneakers in every panel, each panel a different full-body dance pose, no text, no numbers",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "1:1",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Number badges garble; add numbering in post"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 130 by @Ciri_ai (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "portrait-rainy-bus-stop-001",
+   "title": "Rainy bus stop cinematic portrait",
+   "title_zh": "雨夜公交站电影人像",
+   "category": "portrait",
+   "status": "verified",
+   "preview": "images/image/portrait/portrait-rainy-bus-stop-001.jpg",
+   "prompt": "Cinematic nighttime photo of a young woman sitting alone on a wet bus stop bench eating a burger, red jacket and tan corduroy pants, rain-soaked street with orange bokeh city lights reflecting on the ground, neon tube light overhead, moody dark atmospheric street photography, photorealistic, no readable text on signs",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Reference-photo phrasing removed; describe the subject fully for text-to-image"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 103 by @harboriis (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "portrait-underwater-fish-001",
+   "title": "Dreamy underwater portrait with translucent fish",
+   "title_zh": "水下梦幻人像透明鱼群",
+   "category": "portrait",
+   "status": "verified",
+   "preview": "images/image/portrait/portrait-underwater-fish-001.jpg",
+   "prompt": "Dreamy surreal portrait of a young woman in a liquid-like ethereal underwater space, mid-thigh up, flowing sleeveless white dress dissolving into translucent water and shimmering fragments, long dark brown hair streaming sideways as if suspended in water, serene expression, surrounded by about 30 small translucent fish, some striped and some pale silvery white, swimming at multiple depths across foreground midground and background, soft caustic light, photorealistic with painterly glow",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Exact fish counts are approximate; 'about 30' reads better than a hard number"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 99 by @kotobukigraphic (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "portrait-origami-001",
+   "title": "Origami paper art portrait",
+   "title_zh": "折纸艺术人像",
+   "category": "portrait",
+   "status": "verified",
+   "preview": "images/image/portrait/portrait-origami-001.jpg",
+   "prompt": "Ultra-detailed origami paper art portrait of a young woman, entirely crafted from meticulously folded paper layers and intricate geometric origami shapes, realistic paper texture with visible creases and handcrafted folds defining a low-poly facial structure, elegant Japanese-inspired aesthetic, layered paper background with delicate cherry blossoms, stylized mountains and sun motifs, luxurious gold black cream and white palette, dramatic cinematic studio lighting with realistic shadows, handcrafted paper sculpture, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Remove jersey/brand elements from the source prompt; paper texture words carry the style"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 61 by @Inshrah_ali_ (CC0 repo)",
+   "run_with": []
   }
  ],
  "updated": "2026-12-29",
- "version": "0.3.0"
+ "version": "0.4.0"
 }
