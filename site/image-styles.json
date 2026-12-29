@@ -1447,8 +1447,575 @@
    ],
    "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 61 by @Inshrah_ali_ (CC0 repo)",
    "run_with": []
+  },
+  {
+   "id": "ecommerce-palace-perfume-001",
+   "title": "Ancient palace perfume ad, bronze lotus bottle",
+   "title_zh": "古宫殿香水广告青铜莲纹瓶",
+   "category": "ecommerce",
+   "status": "verified",
+   "preview": "images/image/ecommerce/ecommerce-palace-perfume-001.jpg",
+   "prompt": "Ancient Chinese palace perfume advertisement, a bronze perfume bottle with gold-inlaid twisting lotus vines on a dark lacquered stand, mysterious cold haunting imperial palace atmosphere, drifting incense smoke, candlelight glow, silk curtain bokeh behind, vertical composition, photorealistic product photography, no text, no label lettering",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Named historical figures pull likeness issues; keep the bottle the hero"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 6 by @iamaiistudio (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ecommerce-icecream-callout-001",
+   "title": "Ice cream bar with ingredient callouts",
+   "title_zh": "冰淇淋成分标注广告",
+   "category": "ecommerce",
+   "status": "verified",
+   "preview": "images/image/ecommerce/ecommerce-icecream-callout-001.jpg",
+   "prompt": "Photorealistic commercial product render, a {product} centered upright front-facing at a slightly elevated angle, surrounded by floating ingredient pieces with curved arrows pointing to the product, warm golden-yellow gradient background, smooth matte evenly lit, blank label chips with no text, studio advertising photography",
+   "variables": [
+    "{product}"
+   ],
+   "params": {
+    "aspect_ratio": "3:4",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Callout labels garble; blank chips, real copy in post"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 14 by @iamaiistudio (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ecommerce-levitating-food-001",
+   "title": "Levitating deconstructed food photography",
+   "title_zh": "悬浮解构美食摄影",
+   "category": "ecommerce",
+   "status": "verified",
+   "preview": "images/image/ecommerce/ecommerce-levitating-food-001.jpg",
+   "prompt": "Professional studio food photography, a deconstructed {dish} captured mid-air in dramatic high-speed levitation against a seamless dusty pink backdrop, soft even studio lighting, ingredients bursting and floating in dynamic formation above the plate, sharp frozen motion, advertising quality, no text",
+   "variables": [
+    "{dish}"
+   ],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "One dish per image; sets of three turn muddy"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 16 by @iamaiistudio (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ugc-convex-mirror-001",
+   "title": "Convex traffic mirror rainy selfie",
+   "title_zh": "凸面镜雨天自拍",
+   "category": "ugc-realism",
+   "status": "verified",
+   "preview": "images/image/ugc-realism/ugc-convex-mirror-001.jpg",
+   "prompt": "Hyper-realistic outdoor convex traffic mirror selfie, vertical 9:16, a young woman standing in front of a large round roadside safety mirror with a red rim taking a flash selfie, decorated phone case partially covering her face, wet pavement and blurred street behind, overcast rainy light, distorted wide reflection in the mirror, candid phone photo, photorealistic",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Describe the subject fully; reference-identity phrasing does nothing in text-to-image"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 181 by @Shinning1010 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ugc-digicam-lcd-001",
+   "title": "Digicam LCD nostalgia shot",
+   "title_zh": "数码相机屏幕怀旧照",
+   "category": "ugc-realism",
+   "status": "verified",
+   "preview": "images/image/ugc-realism/ugc-digicam-lcd-001.jpg",
+   "prompt": "Realistic close-up of a small digital camera screen glowing brightly in a dark indoor environment, on the LCD a candid early-2010s style photograph of a young East Asian woman with long dark wavy hair beside a wooden shelf packed with colorful comic books, white cardigan over a dark top and faded jeans, captured mid-laugh turning sideways, spontaneous natural expression, flash-lit digicam aesthetic, photorealistic, no readable text on screen",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Screen UI text garbles; keep the frame clean"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 184 by @Ciri_ai (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "ugc-phone-candid-001",
+   "title": "Indistinguishable-from-real phone candid",
+   "title_zh": "以假乱真手机随手拍",
+   "category": "ugc-realism",
+   "status": "verified",
+   "preview": "images/image/ugc-realism/ugc-phone-candid-001.jpg",
+   "prompt": "Ultra-realistic close-up portrait in casual phone photo style, a young woman with natural skin texture and slight shine, no beauty filter, relaxed candid expression looking just past the camera, everyday indoor background slightly out of focus, uneven natural window light, slight phone wide-angle distortion, looks like a random candid photo, no AI-generated feeling, vertical 9:16",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Identity-preservation wording is for edit models; text-to-image needs full description"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 85 by @AiwithZohaib (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "anime-urban-fantasy-crossing-001",
+   "title": "Urban fantasy scramble crossing",
+   "title_zh": "都市奇幻十字路口",
+   "category": "anime-action",
+   "status": "verified",
+   "preview": "images/image/anime-action/anime-urban-fantasy-crossing-001.jpg",
+   "prompt": "Highly detailed anime urban fantasy illustration at a busy Tokyo-style scramble crossing on a bright clear day, street-level wide cinematic composition, modern high-rise buildings with blank billboards, a red broadcast tower in the middle distance, blue sky with fluffy clouds, crowded crosswalk mixing everyday pedestrians with fantasy characters — a silver-haired elf woman in a flowing white dress holding an iced drink, a dwarf businessman with a briefcase, a small dragon perched on a traffic light, no text on billboards",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "16:9",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Billboards must be blank or they fill with fake ads"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 142 by @Ray_CROWN0 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "anime-gothic-android-001",
+   "title": "Gothic android warrior in ruined cathedral",
+   "title_zh": "哥特仿生战士大教堂",
+   "category": "anime-action",
+   "status": "verified",
+   "preview": "images/image/anime-action/anime-gothic-android-001.jpg",
+   "prompt": "Cinematic dark fantasy anime illustration in a ruined gothic cathedral, vertical composition, a lone adult female android warrior seen from behind centered low in frame, kneeling on a reflective stone floor, extremely long flowing silver-white hair spreading across the floor, sleek black blindfold visor, black gothic combat dress with elegant straps, long black opera gloves and thigh-high boots, shafts of light through broken stained glass, detailed cel shading",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "From-behind composition avoids face consistency issues entirely"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 111 by @yanagihara_0805 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "anime-band-finale-001",
+   "title": "Anime band finale, arena confetti",
+   "title_zh": "动漫乐队终演竞技场",
+   "category": "anime-action",
+   "status": "verified",
+   "preview": "images/image/anime-action/anime-band-finale-001.jpg",
+   "prompt": "Dramatic anime concert illustration seen from behind the performers onstage, four young adult women musicians standing shoulder to shoulder at the front of a huge indoor arena with arms around each other in a triumphant post-performance moment, camera slightly behind and below them facing the audience, dense blue-and-gold confetti, sparkling particles, strong white stage spotlights, crowd filling the arena with glow sticks, emotional dazzling atmosphere, blank venue screen with no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "16:9",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Venue screens invite fake logos; keep them blank or pure light"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 107 by @SDAI1807097011 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "game-aaa-screenshot-001",
+   "title": "AAA game screenshot concept, island survival",
+   "title_zh": "3A 游戏截图概念海岛生存",
+   "category": "game-style",
+   "status": "verified",
+   "preview": "images/image/game-style/game-aaa-screenshot-001.jpg",
+   "prompt": "AAA video game screenshot concept, third-person view of a castaway character on a lush tropical island beach at golden hour, detailed stylized-realistic game rendering, palm trees, turquoise water, a handmade raft and campfire, distant volcanic island, volumetric light, rich vegetation, clean HUD-free frame, no text, no UI",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "16:9",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Name no franchise; 'castaway island survival' gets the look without the IP"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 47 by @ChiefMonkeyMike (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "game-rpg-town-anime-001",
+   "title": "RPG town map as anime event scene",
+   "title_zh": "RPG 小镇地图转动画场景",
+   "category": "game-style",
+   "status": "verified",
+   "preview": "images/image/game-style/game-rpg-town-anime-001.jpg",
+   "prompt": "Polished anime event illustration at human eye level in a fantasy village: central stone well, winding paths, hedges, wooden houses, a narrow water canal on the left, in the foreground a silver-haired mage in a purple robe holding a staff and a blonde elf in green-and-brown adventurer clothing leaning over the well together, warm afternoon light, detailed anime background art, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "16:9",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Eye-level conversion works from description alone; no reference map needed"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 140 by @ArtwlDesign (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "game-pixel-parrot-mosaic-001",
+   "title": "Pixel mosaic tropical parrot",
+   "title_zh": "像素马赛克热带鹦鹉",
+   "category": "game-style",
+   "status": "verified",
+   "preview": "images/image/game-style/game-pixel-parrot-mosaic-001.jpg",
+   "prompt": "Vibrant pixel-art mosaic of a tropical parrot perched on a small brown branch in dense rainforest foliage, entire image rendered as a tight grid of tiny square tiles with visible black outlines, stained-glass LED-screen effect, bird in side profile facing right with large curved black beak, pale cream face, bright red-orange forehead and throat, vivid green body, long wings and tail in saturated blue and cyan, layered jungle greens edge to edge",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "1:1",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Tile grid with black outlines is the style; plain pixel art drifts smoother"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 103 by @erikmackinnon (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-ny-two-centuries-001",
+   "title": "New York across two centuries poster",
+   "title_zh": "纽约双世纪海报",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-ny-two-centuries-001.jpg",
+   "prompt": "Cinematic vertical poster of New York City across two centuries in one seamless image, a lone figure standing in the middle of the street at center witnessing time pass, left side 20th-century New York with warm sepia atmosphere, vintage taxis, old newsstands, retro lamps, Chrysler Building and Empire State Building, right side 21st-century New York with glass towers, LED glow and modern cars, dramatic sky split between sepia and blue, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "3:4",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Center figure anchors the split; without it the seam wanders"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 174 by @Shinning1010 (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-glowing-sailboat-001",
+   "title": "Glowing sailboat night illustration",
+   "title_zh": "发光帆船夜景插画",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-glowing-sailboat-001.jpg",
+   "prompt": "Luminous sailboat outlined in glowing golden light floating serenely on dark rippling water under a starry night sky, translucent faintly blue sails catching ethereal light, solid dark hull silhouette, tiny twinkling golden stars across the black sky, crescent moon to the right, lush green reeds and grasses sprouting from smooth grey stones in the foreground with glowing golden florets, golden outline reflected in the water, dreamy illustration, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "9:16",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Foreground reeds give the glow something to reflect against"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 198 by @churvikv (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-istanbul-lineart-001",
+   "title": "Istanbul line-art travel poster",
+   "title_zh": "伊斯坦布尔线描旅行海报",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-istanbul-lineart-001.jpg",
+   "prompt": "Minimalist line-art travel poster of Istanbul as a stylish everyday urban scene, a lively tram street with local residents, commuters, ferry passengers, cafe visitors, simit sellers, students, cyclists and street musicians, domes and minarets in the background, seagulls overhead, fine black linework with flat muted color washes of teal terracotta and sand, generous negative space at top for title, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "3:4",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Everyday-life framing beats postcard landmarks for line art"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 199 by @miilesus (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "poster-food-doodle-001",
+   "title": "Food photography with doodle characters",
+   "title_zh": "美食摄影涂鸦小人",
+   "category": "poster-ads",
+   "status": "verified",
+   "preview": "images/image/poster-ads/poster-food-doodle-001.jpg",
+   "prompt": "Bright food photography of a {dish} on a cafe table, with cute hand-drawn doodle characters interacting with the food — tiny ink characters climbing the dish, sliding down a sauce drip, holding a miniature flag on top — playful mixed-media style, soft daylight, shallow depth of field, cheerful advertising look, no text",
+   "variables": [
+    "{dish}"
+   ],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Specify 3 doodle interactions or they scatter randomly"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 196 by @Taaruk_ (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "character-alchemist-clay-001",
+   "title": "Medieval alchemist claymation sheet",
+   "title_zh": "中世纪炼金师黏土设定",
+   "category": "character",
+   "status": "verified",
+   "preview": "images/image/character/character-alchemist-clay-001.jpg",
+   "prompt": "Asymmetric editorial character concept showcase, stylized 3D stop-motion claymation style with tactile clay felt and leather textures, warm cinematic studio lighting, a charming eccentric traveling medieval alchemist and cartographer in a heavy oversized patched wool coat over a worn leather tunic, small glowing potion vials and rolled parchment scrolls on his utility belt, wide-brimmed traveler's hat, thick round glasses, full-body hero pose with smaller detail insets of his vials and maps, plain warm background, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Material words (clay, felt, leather) carry the stop-motion look"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 375 by @itsPixieVerse (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "character-visual-novel-profile-001",
+   "title": "Visual novel character profile page",
+   "title_zh": "视觉小说角色介绍页",
+   "category": "character",
+   "status": "verified",
+   "preview": "images/image/character/character-visual-novel-profile-001.jpg",
+   "prompt": "Character introduction page styled like an official visual novel profile, a large full-body standing artwork of an original young woman with long chestnut hair and a cream cardigan over a school-style uniform occupying the left half of the page, chibi version of the same character at bottom right, three facial expression variant panels along the bottom, soft pastel background with decorative shapes, clean website layout with blank text areas on the right and no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "16:9",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Name/height/catchphrase fields garble; blank areas, typeset in post",
+    "Without 'large full-body artwork occupying the left half' the model leaves the hero area blank (first test)"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 374 by @iamaiistudio (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "character-3d-cartoon-render-001",
+   "title": "3D cartoon character render",
+   "title_zh": "3D 卡通角色渲染",
+   "category": "character",
+   "status": "verified",
+   "preview": "images/image/character/character-3d-cartoon-render-001.jpg",
+   "prompt": "High-quality 3D CGI render of an original cheerful young woman character in a charming cartoon style, head-and-shoulders portrait, stylized caricature with exaggerated expressive features, big eyes and a warm grin, smooth polished rendering, clean materials, soft ambient lighting with gentle shadows, dynamic camera angle, minimalist bright coral background, professional animated-film quality, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "4:5",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Say animated-film quality, not a studio name"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 87 by @Inshrah_ali_ (CC0 repo)",
+   "run_with": []
+  },
+  {
+   "id": "portrait-rim-light-silhouette-001",
+   "title": "Dark silhouette rim-light portrait",
+   "title_zh": "暗调轮廓光人像",
+   "category": "portrait",
+   "status": "verified",
+   "preview": "images/image/portrait/portrait-rim-light-silhouette-001.jpg",
+   "prompt": "Ultra-realistic dark silhouette portrait of a stylish young woman in side profile, deep black background, dramatic rim lighting tracing hair and jawline edges, trendy sunglasses catching a thin line of light, DSLR photography style, premium fashion editorial, no text",
+   "variables": [],
+   "params": {
+    "aspect_ratio": "3:4",
+    "quality": "1K"
+   },
+   "models_tested": [
+    {
+     "model": "gpt-image-2",
+     "platform": "Kolbo",
+     "credits": 8,
+     "result": "pass",
+     "date": "2026-12-29"
+    }
+   ],
+   "pitfalls": [
+    "Pure black background plus rim light only; any fill light kills it"
+   ],
+   "source": "Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 72 by @XSydneyFan (CC0 repo)",
+   "run_with": []
   }
  ],
  "updated": "2026-12-29",
- "version": "0.4.0"
+ "version": "0.5.0"
 }
