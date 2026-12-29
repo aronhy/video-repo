@@ -81,3 +81,64 @@ New Chinese ink-wash landscape poster, vertical 9:16 composition, Eastern minima
 - ⚠️ Calligraphy renders as fake characters — add real type in post
 
 Source: Adapted and expanded from Evolink-AI/awesome-gpt-image-2-API-Prompts Case 35 by @liyue_ai (CC0 repo), https://x.com/liyue_ai/status/2046215276249993720
+
+## West Lake travel poster, ink and color · 西湖旅行海报水墨设色
+
+- ID: `poster-west-lake-001` · Status: verified · Aspect: 3:4
+
+![West Lake travel poster, ink and color](../../../images/image/poster-ads/poster-west-lake-001.jpg)
+
+```
+Travel poster illustration of West Lake in Hangzhou, Broken Bridge and Leifeng Pagoda across misty water, willow branches framing the foreground, lotus leaves on the lake, soft ink-wash mountains layered in the distance, gentle spring palette of pale green and warm gold, elegant Chinese poster composition with generous sky negative space at top for title text, no text, no calligraphy
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ One-line prompts under-specify; name the landmarks and reserve title space
+
+Source: Adapted and expanded from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 63 by @BNBOKBt5 (CC0 repo)
+
+## Illustrated city food map · 城市美食地图插画
+
+- ID: `poster-city-food-map-001` · Status: verified · Aspect: 3:4
+
+![Illustrated city food map](../../../images/image/poster-ads/poster-city-food-map-001.jpg)
+
+```
+Illustrated map infographic, watercolor and ink hand-drawn illustration on vintage parchment, a whimsical city map with yellow roads, blue river, green park areas, six illustrated landmark buildings and local food stalls with oversized dishes, a cartoon red chili pepper mascot wearing sunglasses giving a thumbs up, border of green leaves and red chili peppers, textured beige parchment background, no text, no labels
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Map labels garble — generate unlabeled and typeset the real names in post
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 110 by @mm_zzm44854 (CC0 repo)
+
+## Peacock botanical vintage art print · 孔雀植物复古装饰画
+
+- ID: `poster-peacock-botanical-001` · Status: verified · Aspect: 3:2
+
+![Peacock botanical vintage art print](../../../images/image/poster-ads/poster-peacock-botanical-001.jpg)
+
+```
+Symmetrical decorative art print featuring two elegant blue peacocks with detailed feather patterns facing each other, surrounded by blue floral elements and intricate vintage botanical ornament, soft beige background, classical floral decor style, rich navy and sky blue details, fine linework, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Say symmetrical twice in spirit: facing each other + symmetrical design
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 194 by @dotey (CC0 repo)
+
+## Endangered animal infographic poster · 濒危动物信息图海报
+
+- ID: `poster-wildlife-infographic-001` · Status: verified · Aspect: 3:4
+
+![Endangered animal infographic poster](../../../images/image/poster-ads/poster-wildlife-infographic-001.jpg)
+
+```
+Visually rich infographic poster about a snow leopard, photorealistic animal as the main focal point in the center, surrounded by annotated diagram panels, structured callout shapes and icon rows suggesting habitat diet and traits, bold graphic design with color blocking and layered shapes, clean off-white background, dense information layout, professional editorial design, all label areas left blank with no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Generated infographic text is fake — blank label areas, real copy in post
+- ⚠️ Even with blank-label instruction, tiny fake text appears in side panels — crop or cover panels when typesetting
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 190 by @iamaiistudio (CC0 repo)
