@@ -96,3 +96,49 @@ Monochromatic grayscale illustration, 3D-rendered character, clean instructional
 - ⚠️ Number badges garble; add numbering in post
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 130 by @Ciri_ai (CC0 repo)
+
+## Medieval alchemist claymation sheet · 中世纪炼金师黏土设定
+
+- ID: `character-alchemist-clay-001` · Status: verified · Aspect: 4:5
+
+![Medieval alchemist claymation sheet](../../../images/image/character/character-alchemist-clay-001.jpg)
+
+```
+Asymmetric editorial character concept showcase, stylized 3D stop-motion claymation style with tactile clay felt and leather textures, warm cinematic studio lighting, a charming eccentric traveling medieval alchemist and cartographer in a heavy oversized patched wool coat over a worn leather tunic, small glowing potion vials and rolled parchment scrolls on his utility belt, wide-brimmed traveler's hat, thick round glasses, full-body hero pose with smaller detail insets of his vials and maps, plain warm background, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Material words (clay, felt, leather) carry the stop-motion look
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 375 by @itsPixieVerse (CC0 repo)
+
+## Visual novel character profile page · 视觉小说角色介绍页
+
+- ID: `character-visual-novel-profile-001` · Status: verified · Aspect: 16:9
+
+![Visual novel character profile page](../../../images/image/character/character-visual-novel-profile-001.jpg)
+
+```
+Character introduction page styled like an official visual novel profile, a large full-body standing artwork of an original young woman with long chestnut hair and a cream cardigan over a school-style uniform occupying the left half of the page, chibi version of the same character at bottom right, three facial expression variant panels along the bottom, soft pastel background with decorative shapes, clean website layout with blank text areas on the right and no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Name/height/catchphrase fields garble; blank areas, typeset in post
+- ⚠️ Without 'large full-body artwork occupying the left half' the model leaves the hero area blank (first test)
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 374 by @iamaiistudio (CC0 repo)
+
+## 3D cartoon character render · 3D 卡通角色渲染
+
+- ID: `character-3d-cartoon-render-001` · Status: verified · Aspect: 4:5
+
+![3D cartoon character render](../../../images/image/character/character-3d-cartoon-render-001.jpg)
+
+```
+High-quality 3D CGI render of an original cheerful young woman character in a charming cartoon style, head-and-shoulders portrait, stylized caricature with exaggerated expressive features, big eyes and a warm grin, smooth polished rendering, clean materials, soft ambient lighting with gentle shadows, dynamic camera angle, minimalist bright coral background, professional animated-film quality, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Say animated-film quality, not a studio name
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 87 by @Inshrah_ali_ (CC0 repo)
