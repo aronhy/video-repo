@@ -2,7 +2,9 @@
 
 ## Christmas sale poster, product hero · 圣诞促销海报产品主视觉
 
-- ID: `poster-christmas-sale-001` · Status: seed · Aspect: 4:5
+- ID: `poster-christmas-sale-001` · Status: verified · Aspect: 4:5
+
+![Christmas sale poster, product hero](../../../images/image/poster-ads/poster-christmas-sale-001.jpg)
 
 ```
 Premium Christmas advertising poster background, a {product} on a deep green velvet podium, gold ornaments and pine branches framing the edges, soft falling snow, warm spotlight from above, generous empty space in the upper third for headline text, photorealistic product photography, no text, no letters
@@ -10,6 +12,7 @@ Premium Christmas advertising poster background, a {product} on a deep green vel
 
 Variables: {product}
 
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
 - ⚠️ Never let the model render headline text — add type in post
 - ⚠️ Reserve negative space in the prompt or the layout fights you
 
@@ -17,7 +20,9 @@ Source: Original production work
 
 ## All I want for Christmas meme still · 圣诞愿望梗图定格
 
-- ID: `poster-meme-wish-001` · Status: seed · Aspect: 9:16
+- ID: `poster-meme-wish-001` · Status: verified · Aspect: 9:16
+
+![All I want for Christmas meme still](../../../images/image/poster-ads/poster-meme-wish-001.jpg)
 
 ```
 Comedic photo of a {person} kneeling beside a Christmas tree with hands clasped in an exaggerated wishing pose, eyes closed, a single luxury gift box under the tree glowing like treasure, cozy living room, warm fairy lights, candid snapshot framing, photorealistic, vertical 9:16
@@ -25,6 +30,7 @@ Comedic photo of a {person} kneeling beside a Christmas tree with hands clasped 
 
 Variables: {person}
 
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
 - ⚠️ Exaggerated expression is the joke — do not tone it down
 
 Source: Replication study of a viral Christmas meme; prompt rewritten
