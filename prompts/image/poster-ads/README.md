@@ -142,3 +142,65 @@ Visually rich infographic poster about a snow leopard, photorealistic animal as 
 - ⚠️ Even with blank-label instruction, tiny fake text appears in side panels — crop or cover panels when typesetting
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 190 by @iamaiistudio (CC0 repo)
+
+## New York across two centuries poster · 纽约双世纪海报
+
+- ID: `poster-ny-two-centuries-001` · Status: verified · Aspect: 3:4
+
+![New York across two centuries poster](../../../images/image/poster-ads/poster-ny-two-centuries-001.jpg)
+
+```
+Cinematic vertical poster of New York City across two centuries in one seamless image, a lone figure standing in the middle of the street at center witnessing time pass, left side 20th-century New York with warm sepia atmosphere, vintage taxis, old newsstands, retro lamps, Chrysler Building and Empire State Building, right side 21st-century New York with glass towers, LED glow and modern cars, dramatic sky split between sepia and blue, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Center figure anchors the split; without it the seam wanders
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 174 by @Shinning1010 (CC0 repo)
+
+## Glowing sailboat night illustration · 发光帆船夜景插画
+
+- ID: `poster-glowing-sailboat-001` · Status: verified · Aspect: 9:16
+
+![Glowing sailboat night illustration](../../../images/image/poster-ads/poster-glowing-sailboat-001.jpg)
+
+```
+Luminous sailboat outlined in glowing golden light floating serenely on dark rippling water under a starry night sky, translucent faintly blue sails catching ethereal light, solid dark hull silhouette, tiny twinkling golden stars across the black sky, crescent moon to the right, lush green reeds and grasses sprouting from smooth grey stones in the foreground with glowing golden florets, golden outline reflected in the water, dreamy illustration, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Foreground reeds give the glow something to reflect against
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 198 by @churvikv (CC0 repo)
+
+## Istanbul line-art travel poster · 伊斯坦布尔线描旅行海报
+
+- ID: `poster-istanbul-lineart-001` · Status: verified · Aspect: 3:4
+
+![Istanbul line-art travel poster](../../../images/image/poster-ads/poster-istanbul-lineart-001.jpg)
+
+```
+Minimalist line-art travel poster of Istanbul as a stylish everyday urban scene, a lively tram street with local residents, commuters, ferry passengers, cafe visitors, simit sellers, students, cyclists and street musicians, domes and minarets in the background, seagulls overhead, fine black linework with flat muted color washes of teal terracotta and sand, generous negative space at top for title, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Everyday-life framing beats postcard landmarks for line art
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 199 by @miilesus (CC0 repo)
+
+## Food photography with doodle characters · 美食摄影涂鸦小人
+
+- ID: `poster-food-doodle-001` · Status: verified · Aspect: 4:5
+
+![Food photography with doodle characters](../../../images/image/poster-ads/poster-food-doodle-001.jpg)
+
+```
+Bright food photography of a {dish} on a cafe table, with cute hand-drawn doodle characters interacting with the food — tiny ink characters climbing the dish, sliding down a sauce drip, holding a miniature flag on top — playful mixed-media style, soft daylight, shallow depth of field, cheerful advertising look, no text
+```
+
+Variables: {dish}
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Specify 3 doodle interactions or they scatter randomly
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 196 by @Taaruk_ (CC0 repo)
