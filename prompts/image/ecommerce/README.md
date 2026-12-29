@@ -2,7 +2,9 @@
 
 ## Luxury bag in a frosted Christmas window · 奢侈品包圣诞橱窗
 
-- ID: `ecommerce-luxury-bag-window-001` · Status: seed · Aspect: 9:16
+- ID: `ecommerce-luxury-bag-window-001` · Status: verified · Aspect: 9:16
+
+![Luxury bag in a frosted Christmas window](../../../images/image/ecommerce/ecommerce-luxury-bag-window-001.jpg)
 
 ```
 A {bag_color} quilted luxury handbag with a gold chain strap displayed inside an elegant boutique window at Christmas, frost patterns on the glass edges, warm golden interior light, pine branches and soft bokeh fairy lights behind the bag, gentle snow outside the window, photorealistic product photography, centered composition, shallow depth of field, no text, no readable brand lettering except accurate hardware logo
@@ -10,6 +12,7 @@ A {bag_color} quilted luxury handbag with a gold chain strap displayed inside an
 
 Variables: {bag_color}
 
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
 - ⚠️ Generated brand lettering often garbles — keep packaging plain and unbranded, verify hardware logo zoomed-in before publishing
 - ⚠️ Frost must stay on glass edges, not covering the product
 
@@ -17,7 +20,9 @@ Source: Original production work (DSvintage Christmas window series)
 
 ## Warehouse full of designer bags, presenter selfie · 仓库满墙名牌包自拍
 
-- ID: `ecommerce-bag-warehouse-001` · Status: seed · Aspect: 9:16
+- ID: `ecommerce-bag-warehouse-001` · Status: verified · Aspect: 9:16
+
+![Warehouse full of designer bags, presenter selfie](../../../images/image/ecommerce/ecommerce-bag-warehouse-001.jpg)
 
 ```
 Close front-camera selfie of a {presenter} standing in a bright warehouse aisle, floor-to-ceiling shelves behind filled with hundreds of luxury handbags in dust bags and boxes, cardboard shipping boxes stacked nearby, natural window light, real skin texture with slight shine, no beauty filter, casual plain clothing, candid expression mid-sentence, photorealistic phone photo, slight wide-angle distortion
@@ -25,6 +30,7 @@ Close front-camera selfie of a {presenter} standing in a bright warehouse aisle,
 
 Variables: {presenter}
 
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
 - ⚠️ Keep presenter-to-boxes scale realistic; models tend to shrink the person
 - ⚠️ Plain clothing only — printed lettering garbles
 
@@ -32,7 +38,9 @@ Source: Original production work (DSvintage warehouse UGC)
 
 ## Beaded bracelet on wrist, lifestyle close-up · 串珠手链佩戴特写
 
-- ID: `ecommerce-beaded-bracelet-001` · Status: seed · Aspect: 4:5
+- ID: `ecommerce-beaded-bracelet-001` · Status: verified · Aspect: 4:5
+
+![Beaded bracelet on wrist, lifestyle close-up](../../../images/image/ecommerce/ecommerce-beaded-bracelet-001.jpg)
 
 ```
 Close-up lifestyle photo of a woman's wrist wearing a {bead_material} beaded bracelet, hand resting on a light linen surface next to a cup of tea, soft morning window light, individual beads sharp with natural reflections, skin texture realistic, shallow depth of field, warm neutral tones, photorealistic e-commerce photography, no text
@@ -40,6 +48,7 @@ Close-up lifestyle photo of a woman's wrist wearing a {bead_material} beaded bra
 
 Variables: {bead_material}
 
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
 - ⚠️ Count the beads and check the string path — models merge beads
 - ⚠️ Fingers are the usual failure point; crop above the knuckles if needed
 
