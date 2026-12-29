@@ -2,7 +2,9 @@
 
 ## Hanfu portrait, garden light · 汉服人像庭院光
 
-- ID: `portrait-hanfu-001` · Status: seed · Aspect: 9:16
+- ID: `portrait-hanfu-001` · Status: verified · Aspect: 9:16
+
+![Hanfu portrait, garden light](../../../images/image/portrait/portrait-hanfu-001.jpg)
 
 ```
 Portrait of a {person} wearing flowing {hanfu_color} hanfu with wide sleeves, standing in a classical Chinese garden beside a pond, willow branches overhead, soft diffused afternoon light, gentle breeze in the fabric, photorealistic, shallow depth of field, vertical 9:16
@@ -10,13 +12,16 @@ Portrait of a {person} wearing flowing {hanfu_color} hanfu with wide sleeves, st
 
 Variables: {person}, {hanfu_color}
 
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
 - ⚠️ If a reference face is used, lock face/hair first or the costume restyles the person
 
 Source: Original production work
 
 ## 35mm film street portrait · 35mm 胶片街拍人像
 
-- ID: `portrait-film-street-001` · Status: seed · Aspect: 3:2
+- ID: `portrait-film-street-001` · Status: verified · Aspect: 3:2
+
+![35mm film street portrait](../../../images/image/portrait/portrait-film-street-001.jpg)
 
 ```
 35mm film photograph of a {person} crossing a city street at golden hour, visible film grain, slightly faded colors, halation around highlights, candid unposed moment, motion in the background crowd, photorealistic analog photography aesthetic
@@ -24,6 +29,7 @@ Source: Original production work
 
 Variables: {person}
 
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
 - ⚠️ Ask for grain and halation explicitly or it renders clean digital
 
 Source: Original
