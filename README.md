@@ -21,6 +21,13 @@ variables, parameters, cost, and the failure modes from real production.
 |---|---|
 | _Your logo here_ | Founding sponsor — claim the slot via [SPONSORS.md](SPONSORS.md) |
 
+## 🔗 Tools we use (affiliate)
+
+- **[Kolbo.AI](https://app.kolbo.ai/?via=aronhouyu)** — the platform we use
+  to test the prompts in this repo (GPT Image 2 previews, Kling video
+  drafts). Sign up via the link and use code `ARONHOUYU`.
+  _Affiliate link: we may earn credits or commission at no extra cost to you._
+
 ## 🎬 Video prompts
 
 | Category | Entry | Reference | Model | Draft cost |
