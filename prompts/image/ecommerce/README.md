@@ -119,3 +119,52 @@ Variables: {product}
 - ⚠️ Brand label text garbles at miniature scale — plain label, add type in post
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 1 by @Strength04_X (CC0 repo)
+
+## Ancient palace perfume ad, bronze lotus bottle · 古宫殿香水广告青铜莲纹瓶
+
+- ID: `ecommerce-palace-perfume-001` · Status: verified · Aspect: 9:16
+
+![Ancient palace perfume ad, bronze lotus bottle](../../../images/image/ecommerce/ecommerce-palace-perfume-001.jpg)
+
+```
+Ancient Chinese palace perfume advertisement, a bronze perfume bottle with gold-inlaid twisting lotus vines on a dark lacquered stand, mysterious cold haunting imperial palace atmosphere, drifting incense smoke, candlelight glow, silk curtain bokeh behind, vertical composition, photorealistic product photography, no text, no label lettering
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Named historical figures pull likeness issues; keep the bottle the hero
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 6 by @iamaiistudio (CC0 repo)
+
+## Ice cream bar with ingredient callouts · 冰淇淋成分标注广告
+
+- ID: `ecommerce-icecream-callout-001` · Status: verified · Aspect: 3:4
+
+![Ice cream bar with ingredient callouts](../../../images/image/ecommerce/ecommerce-icecream-callout-001.jpg)
+
+```
+Photorealistic commercial product render, a {product} centered upright front-facing at a slightly elevated angle, surrounded by floating ingredient pieces with curved arrows pointing to the product, warm golden-yellow gradient background, smooth matte evenly lit, blank label chips with no text, studio advertising photography
+```
+
+Variables: {product}
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Callout labels garble; blank chips, real copy in post
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 14 by @iamaiistudio (CC0 repo)
+
+## Levitating deconstructed food photography · 悬浮解构美食摄影
+
+- ID: `ecommerce-levitating-food-001` · Status: verified · Aspect: 4:5
+
+![Levitating deconstructed food photography](../../../images/image/ecommerce/ecommerce-levitating-food-001.jpg)
+
+```
+Professional studio food photography, a deconstructed {dish} captured mid-air in dramatic high-speed levitation against a seamless dusty pink backdrop, soft even studio lighting, ingredients bursting and floating in dynamic formation above the plate, sharp frozen motion, advertising quality, no text
+```
+
+Variables: {dish}
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ One dish per image; sets of three turn muddy
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 16 by @iamaiistudio (CC0 repo)
