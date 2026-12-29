@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aronhouyu Prompt Repo — Tested Image & Video Prompts</title>
+<meta name="description" content="Curated, cross-model image-style prompts with variables, parameters and production pitfalls. By aronhouyu.">
+<style>
+:root{--bg:#0f1115;--card:#171a21;--text:#e8eaed;--muted:#9aa3af;--accent:#ffb020;--border:#262b36}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:32px 20px 8px;max-width:1100px;margin:auto}
+h1{margin:0 0 8px;font-size:30px}.sub{color:var(--muted);margin:0 0 16px}
+.sponsor{border:1px dashed var(--accent);border-radius:12px;padding:14px 16px;margin:16px 0;color:var(--muted)}
+.sponsor b{color:var(--accent)}a{color:var(--accent)}
+.controls{max-width:1100px;margin:auto;padding:8px 20px;display:flex;gap:10px;flex-wrap:wrap}
+input,select{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:15px}
+input{flex:1;min-width:200px}
+.grid{max-width:1100px;margin:auto;padding:16px 20px 48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+.card h3{margin:0 0 4px;font-size:17px}.card img{width:100%;border-radius:10px;margin-bottom:10px;display:block}.zh{color:var(--muted);font-size:13px;margin-bottom:10px}
+.tag{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 9px;font-size:12px;color:var(--muted);margin-right:6px}
+.prompt{background:#0b0d10;border:1px solid var(--border);border-radius:10px;padding:10px;font-size:13px;line-height:1.5;white-space:pre-wrap;word-break:break-word;max-height:150px;overflow:auto}
+.pit{color:var(--muted);font-size:13px;margin:10px 0 0;padding-left:18px}
+button{background:var(--accent);color:#111;border:0;border-radius:10px;padding:9px 14px;font-weight:600;cursor:pointer;margin-top:12px}
+footer{max-width:1100px;margin:auto;padding:0 20px 40px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>aronhouyu Prompt Repo</h1>
+<p class="sub">Tested image-style prompts you can actually reproduce — full prompt, variables, parameters, pitfalls. By <a href="https://x.com/aronhouyu">@aronhouyu</a>.</p>
+<div class="sponsor"><b>Founding sponsor slot open — $99/month.</b> Your AI image/video tool or API here + repo banner + monthly X post. <a href="https://github.com/aronhy/video-repo/blob/main/SPONSORS.md">Claim the slot</a></div>
+</header>
+<div class="controls">
+<input id="q" type="search" placeholder="Search styles…">
+<select id="cat"><option value="">All categories</option></select>
+</div>
+<main class="grid" id="grid"></main>
+<footer>Code MIT · Prompts &amp; previews CC BY 4.0 · <a href="https://github.com/aronhy/video-repo">GitHub repo</a></footer>
+<script>
+const grid=document.getElementById('grid'),q=document.getElementById('q'),cat=document.getElementById('cat');
+let DATA={categories:[],styles:[]};
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){
+  const needle=q.value.toLowerCase(),c=cat.value;
+  grid.innerHTML=DATA.styles.filter(s=>(!c||s.category===c)&&(!needle||(s.title+s.title_zh+s.prompt+s.category).toLowerCase().includes(needle)))
+  .map(s=>`<article class="card">${s.preview?`<img loading="lazy" src="../${s.preview}" alt="${esc(s.title)}">`:''}<h3>${esc(s.title)}</h3><div class="zh">${esc(s.title_zh)}</div>
+  <span class="tag">${esc(s.category)}</span><span class="tag">${esc(s.status)}</span><span class="tag">${esc(s.params.aspect_ratio)}</span>
+  <div class="prompt">${esc(s.prompt)}</div>
+  ${s.pitfalls.length?`<ul class="pit">${s.pitfalls.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
+  <button data-copy="${esc(s.id)}">Copy prompt</button></article>`).join('')||'<p>No styles match.</p>';
+  grid.querySelectorAll('button').forEach(b=>b.onclick=()=>{const s=DATA.styles.find(x=>x.id===b.dataset.copy);navigator.clipboard.writeText(s.prompt);b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)});
+}
+fetch('image-styles.json').then(r=>r.json()).then(d=>{DATA=d;d.categories.forEach(c=>{const o=document.createElement('option');o.value=c.id;o.textContent=c.en+' · '+c.zh;cat.appendChild(o)});render()});
+q.oninput=render;cat.onchange=render;
+</script>
+</body>
+</html>
