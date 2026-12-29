@@ -112,3 +112,48 @@ Pose reference sheet, 4x4 grid of 16 panels, same young adult female dancer in e
 - ⚠️ Same outfit description repeated locks identity across panels
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 133 by @ExquisitMe (CC0 repo)
+
+## Urban fantasy scramble crossing · 都市奇幻十字路口
+
+- ID: `anime-urban-fantasy-crossing-001` · Status: verified · Aspect: 16:9
+
+![Urban fantasy scramble crossing](../../../images/image/anime-action/anime-urban-fantasy-crossing-001.jpg)
+
+```
+Highly detailed anime urban fantasy illustration at a busy Tokyo-style scramble crossing on a bright clear day, street-level wide cinematic composition, modern high-rise buildings with blank billboards, a red broadcast tower in the middle distance, blue sky with fluffy clouds, crowded crosswalk mixing everyday pedestrians with fantasy characters — a silver-haired elf woman in a flowing white dress holding an iced drink, a dwarf businessman with a briefcase, a small dragon perched on a traffic light, no text on billboards
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Billboards must be blank or they fill with fake ads
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 142 by @Ray_CROWN0 (CC0 repo)
+
+## Gothic android warrior in ruined cathedral · 哥特仿生战士大教堂
+
+- ID: `anime-gothic-android-001` · Status: verified · Aspect: 9:16
+
+![Gothic android warrior in ruined cathedral](../../../images/image/anime-action/anime-gothic-android-001.jpg)
+
+```
+Cinematic dark fantasy anime illustration in a ruined gothic cathedral, vertical composition, a lone adult female android warrior seen from behind centered low in frame, kneeling on a reflective stone floor, extremely long flowing silver-white hair spreading across the floor, sleek black blindfold visor, black gothic combat dress with elegant straps, long black opera gloves and thigh-high boots, shafts of light through broken stained glass, detailed cel shading
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ From-behind composition avoids face consistency issues entirely
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 111 by @yanagihara_0805 (CC0 repo)
+
+## Anime band finale, arena confetti · 动漫乐队终演竞技场
+
+- ID: `anime-band-finale-001` · Status: verified · Aspect: 16:9
+
+![Anime band finale, arena confetti](../../../images/image/anime-action/anime-band-finale-001.jpg)
+
+```
+Dramatic anime concert illustration seen from behind the performers onstage, four young adult women musicians standing shoulder to shoulder at the front of a huge indoor arena with arms around each other in a triumphant post-performance moment, camera slightly behind and below them facing the audience, dense blue-and-gold confetti, sparkling particles, strong white stage spotlights, crowd filling the arena with glow sticks, emotional dazzling atmosphere, blank venue screen with no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Venue screens invite fake logos; keep them blank or pure light
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 107 by @SDAI1807097011 (CC0 repo)
