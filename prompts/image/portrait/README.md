@@ -125,3 +125,18 @@ Ultra-detailed origami paper art portrait of a young woman, entirely crafted fro
 - ⚠️ Remove jersey/brand elements from the source prompt; paper texture words carry the style
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 61 by @Inshrah_ali_ (CC0 repo)
+
+## Dark silhouette rim-light portrait · 暗调轮廓光人像
+
+- ID: `portrait-rim-light-silhouette-001` · Status: verified · Aspect: 3:4
+
+![Dark silhouette rim-light portrait](../../../images/image/portrait/portrait-rim-light-silhouette-001.jpg)
+
+```
+Ultra-realistic dark silhouette portrait of a stylish young woman in side profile, deep black background, dramatic rim lighting tracing hair and jawline edges, trendy sunglasses catching a thin line of light, DSLR photography style, premium fashion editorial, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Pure black background plus rim light only; any fill light kills it
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 72 by @XSydneyFan (CC0 repo)
