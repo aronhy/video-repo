@@ -52,3 +52,33 @@ Variables: {shop_type}
 - ⚠️ Specify no anti-aliasing or it turns into a blurry painting
 
 Source: Original
+
+## Japanese gacha game summon screen · 日式抽卡游戏召唤画面
+
+- ID: `game-gacha-screen-001` · Status: verified · Aspect: 9:16
+
+![Japanese gacha game summon screen](../../../images/image/game-style/game-gacha-screen-001.jpg)
+
+```
+Mobile gacha game summon screen illustration, a radiant five-star character reveal moment — original anime heroine in ornate white and gold armor emerging from a burst of golden light and floating crystals, dramatic rays, sparkling particle effects, ornate fantasy frame border, vibrant saturated colors, polished Japanese mobile game art style, no text, no UI buttons, no logo
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ UI text and buttons garble — generate the key art clean and build UI in post
+
+Source: Adapted and expanded from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 35 by @the_wheel_2024 (CC0 repo)
+
+## Pixel game concept board · 像素游戏概念板
+
+- ID: `game-pixel-concept-board-001` · Status: verified · Aspect: 16:9
+
+![Pixel game concept board](../../../images/image/game-style/game-pixel-concept-board-001.jpg)
+
+```
+Pixel-art game concept board for a cozy farming life-sim game: central scene overview of a pixel village with farm, river and market, character sprite three-view turnarounds arranged around the edges, close-up scene details along the bottom, crisp pixels, no anti-aliasing, warm 16-bit palette, clean presentation layout, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Keep it an original game concept; named TV/franchise themes pull copyrighted designs
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 15 by @sciencedegens (CC0 repo)
