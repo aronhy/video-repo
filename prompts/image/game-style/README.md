@@ -82,3 +82,48 @@ Pixel-art game concept board for a cozy farming life-sim game: central scene ove
 - ⚠️ Keep it an original game concept; named TV/franchise themes pull copyrighted designs
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 15 by @sciencedegens (CC0 repo)
+
+## AAA game screenshot concept, island survival · 3A 游戏截图概念海岛生存
+
+- ID: `game-aaa-screenshot-001` · Status: verified · Aspect: 16:9
+
+![AAA game screenshot concept, island survival](../../../images/image/game-style/game-aaa-screenshot-001.jpg)
+
+```
+AAA video game screenshot concept, third-person view of a castaway character on a lush tropical island beach at golden hour, detailed stylized-realistic game rendering, palm trees, turquoise water, a handmade raft and campfire, distant volcanic island, volumetric light, rich vegetation, clean HUD-free frame, no text, no UI
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Name no franchise; 'castaway island survival' gets the look without the IP
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 47 by @ChiefMonkeyMike (CC0 repo)
+
+## RPG town map as anime event scene · RPG 小镇地图转动画场景
+
+- ID: `game-rpg-town-anime-001` · Status: verified · Aspect: 16:9
+
+![RPG town map as anime event scene](../../../images/image/game-style/game-rpg-town-anime-001.jpg)
+
+```
+Polished anime event illustration at human eye level in a fantasy village: central stone well, winding paths, hedges, wooden houses, a narrow water canal on the left, in the foreground a silver-haired mage in a purple robe holding a staff and a blonde elf in green-and-brown adventurer clothing leaning over the well together, warm afternoon light, detailed anime background art, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Eye-level conversion works from description alone; no reference map needed
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 140 by @ArtwlDesign (CC0 repo)
+
+## Pixel mosaic tropical parrot · 像素马赛克热带鹦鹉
+
+- ID: `game-pixel-parrot-mosaic-001` · Status: verified · Aspect: 1:1
+
+![Pixel mosaic tropical parrot](../../../images/image/game-style/game-pixel-parrot-mosaic-001.jpg)
+
+```
+Vibrant pixel-art mosaic of a tropical parrot perched on a small brown branch in dense rainforest foliage, entire image rendered as a tight grid of tiny square tiles with visible black outlines, stained-glass LED-screen effect, bird in side profile facing right with large curved black beak, pale cream face, bright red-orange forehead and throat, vivid green body, long wings and tail in saturated blue and cyan, layered jungle greens edge to edge
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Tile grid with black outlines is the style; plain pixel art drifts smoother
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 103 by @erikmackinnon (CC0 repo)
