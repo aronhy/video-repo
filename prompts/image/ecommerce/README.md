@@ -85,3 +85,37 @@ Minimalist studio product photography, a small transparent glass facial oil drop
 - ⚠️ Original had label typography; removed — add branding in post
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts Case 13 by @iamaiistudio (CC0 repo), https://x.com/iamaiistudio/status/2067413876564795743
+
+## Luxury watch emerging from darkness · 奢华腕表暗夜光束
+
+- ID: `ecommerce-luxury-watch-beam-001` · Status: verified · Aspect: 4:5
+
+![Luxury watch emerging from darkness](../../../images/image/ecommerce/ecommerce-luxury-watch-beam-001.jpg)
+
+```
+Luxury {product} emerging from darkness, extreme macro detail, golden sparks and floating particles around it, dramatic light streaks reflecting across the surface, slow-motion water splash frozen in midair, cinematic black-and-gold environment, premium commercial lighting, ultra-realistic reflections, product hero shot, photorealistic, no text, no logo
+```
+
+Variables: {product}
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Video-style verbs (camera circles, assembling) confuse still generation — keep static descriptors
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ad-creative Case 30 by @meng_dagg695 (CC0 repo)
+
+## Miniature workers diorama product ad · 微缩小人施工产品广告
+
+- ID: `ecommerce-miniature-diorama-001` · Status: verified · Aspect: 4:5
+
+![Miniature workers diorama product ad](../../../images/image/ecommerce/ecommerce-miniature-diorama-001.jpg)
+
+```
+Hyper-realistic miniature diorama product advertisement featuring an oversized {product} on a circular platform, tiny figurine construction workers in yellow coveralls and white hard hats climbing scaffolding around it, painting it with rollers, operating a small tower crane, unloading a miniature flatbed truck, metal scaffolding, orange traffic cones, wooden barricades, warm beige and cream palette, studio lighting, plain unbranded label, no text
+```
+
+Variables: {product}
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Brand label text garbles at miniature scale — plain label, add type in post
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ecommerce Case 1 by @Strength04_X (CC0 repo)
