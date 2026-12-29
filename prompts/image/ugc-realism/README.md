@@ -97,3 +97,48 @@ Amateur phone photo of an open notebook lying flat on a desk, filled with casual
 - ⚠️ Handwriting will be illegible scribble — that's the authentic look; don't ask for readable text
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 3 by @patrickassale (CC0 repo)
+
+## Convex traffic mirror rainy selfie · 凸面镜雨天自拍
+
+- ID: `ugc-convex-mirror-001` · Status: verified · Aspect: 9:16
+
+![Convex traffic mirror rainy selfie](../../../images/image/ugc-realism/ugc-convex-mirror-001.jpg)
+
+```
+Hyper-realistic outdoor convex traffic mirror selfie, vertical 9:16, a young woman standing in front of a large round roadside safety mirror with a red rim taking a flash selfie, decorated phone case partially covering her face, wet pavement and blurred street behind, overcast rainy light, distorted wide reflection in the mirror, candid phone photo, photorealistic
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Describe the subject fully; reference-identity phrasing does nothing in text-to-image
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 181 by @Shinning1010 (CC0 repo)
+
+## Digicam LCD nostalgia shot · 数码相机屏幕怀旧照
+
+- ID: `ugc-digicam-lcd-001` · Status: verified · Aspect: 4:5
+
+![Digicam LCD nostalgia shot](../../../images/image/ugc-realism/ugc-digicam-lcd-001.jpg)
+
+```
+Realistic close-up of a small digital camera screen glowing brightly in a dark indoor environment, on the LCD a candid early-2010s style photograph of a young East Asian woman with long dark wavy hair beside a wooden shelf packed with colorful comic books, white cardigan over a dark top and faded jeans, captured mid-laugh turning sideways, spontaneous natural expression, flash-lit digicam aesthetic, photorealistic, no readable text on screen
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Screen UI text garbles; keep the frame clean
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 184 by @Ciri_ai (CC0 repo)
+
+## Indistinguishable-from-real phone candid · 以假乱真手机随手拍
+
+- ID: `ugc-phone-candid-001` · Status: verified · Aspect: 9:16
+
+![Indistinguishable-from-real phone candid](../../../images/image/ugc-realism/ugc-phone-candid-001.jpg)
+
+```
+Ultra-realistic close-up portrait in casual phone photo style, a young woman with natural skin texture and slight shine, no beauty filter, relaxed candid expression looking just past the camera, everyday indoor background slightly out of focus, uneven natural window light, slight phone wide-angle distortion, looks like a random candid photo, no AI-generated feeling, vertical 9:16
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Identity-preservation wording is for edit models; text-to-image needs full description
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 85 by @AiwithZohaib (CC0 repo)
