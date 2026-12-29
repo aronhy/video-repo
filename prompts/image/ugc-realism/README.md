@@ -52,3 +52,48 @@ Variables: {person}
 - ⚠️ Microphone flags invite garbled station logos — specify plain unbranded
 
 Source: Original production work (TikTok street UGC)
+
+## Mirror selfie, golden hour bedroom · 卧室镜面自拍黄金时刻
+
+- ID: `ugc-mirror-selfie-001` · Status: verified · Aspect: 9:16
+
+![Mirror selfie, golden hour bedroom](../../../images/image/ugc-realism/ugc-mirror-selfie-001.jpg)
+
+```
+Mirror selfie of a young woman in her mid-20s with realistic skin texture sitting on a cozy slightly messy bed, holding a smartphone up to the mirror, casual grey loungewear, soft golden-hour light from a side window, warm moody atmosphere, 35mm lens look, sharp focus on the subject in the mirror, blurred background bokeh, photorealistic phone photo, no text, no watermark
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Check the phone and hands in the mirror — extra fingers hide there
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 5 by @Shinning1010 (CC0 repo)
+
+## Candid bedroom selfie, fairy lights · 卧室随手自拍串灯背景
+
+- ID: `ugc-candid-bedroom-selfie-001` · Status: verified · Aspect: 9:16
+
+![Candid bedroom selfie, fairy lights](../../../images/image/ugc-realism/ugc-candid-bedroom-selfie-001.jpg)
+
+```
+Candid selfie of a young woman with shoulder-length honey-blonde hair, green-grey eyes, rosy cheeks, natural no-makeup look, wearing a light grey hoodie, looking slightly off-camera with a relaxed expression, cozy bedroom behind with warm fairy lights on a pink wall, unmade bed with tan bedding, small white desk with stacked books, soft warm ambient light, photorealistic casual phone photo
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ 'No-makeup makeup' phrasing keeps it candid; 'beautiful' pushes it polished
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts portrait Case 26 by @charliejhills (CC0 repo)
+
+## Amateur photo of handwritten notebook · 手写笔记本随手拍
+
+- ID: `ugc-handwritten-notebook-001` · Status: verified · Aspect: 4:5
+
+![Amateur photo of handwritten notebook](../../../images/image/ugc-realism/ugc-handwritten-notebook-001.jpg)
+
+```
+Amateur phone photo of an open notebook lying flat on a desk, filled with casual slightly messy handwritten notes in black ballpoint pen, natural imperfections, crossed-out words, underlined headings, shot from slightly above, natural daylight from a window, no flash, casual desk setting with a coffee cup at the edge, photorealistic
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Handwriting will be illegible scribble — that's the authentic look; don't ask for readable text
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts ui Case 3 by @patrickassale (CC0 repo)
