@@ -66,3 +66,49 @@ Anime-style illustration of a high-impact martial arts battle between two young 
 - ⚠️ Lock each fighter's color theme or they swap mid-series
 
 Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts Case 10 by @Tanemomi_Ver2 (CC0 repo), https://x.com/Tanemomi_Ver2/status/2046063806846214265
+
+## Mecha pilot key visual, sea platform · 机甲驾驶员海上平台主视觉
+
+- ID: `anime-mecha-pilot-001` · Status: verified · Aspect: 9:16
+
+![Mecha pilot key visual, sea platform](../../../images/image/anime-action/anime-mecha-pilot-001.jpg)
+
+```
+Anime key visual of an adult woman mecha pilot, pale skin smudged with soot and salt spray, sharp amber eyes with glowing HUD reticles, waist-length ash-white hair in a high ponytail whipping in sea wind, matte gunmetal exoskeleton armor on shoulders forearms and shins, exposed hydraulic pistons at joints, glowing cyan coolant lines, oversized oil-stained hangar jacket half slipping off one shoulder, massive rail cannon resting on her shoulder, standing on the rusted edge of a tilted steel platform over dark water, dramatic overcast light, detailed cel shading
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Specify adult pilot; armor detail density needs a vertical canvas
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 364 by @old_pgmrs_will (CC0 repo)
+
+## 1990s anime rebel portrait · 90 年代动漫叛逆青年
+
+- ID: `anime-90s-rebel-001` · Status: verified · Aspect: 4:5
+
+![1990s anime rebel portrait](../../../images/image/anime-action/anime-90s-rebel-001.jpg)
+
+```
+1990s anime illustration portrait of a confident young man with sharp features and tousled dark hair, strong-willed slightly rebellious expression, muted slightly desaturated palette of classic cel animation, visible cel shading with hard shadow shapes, plain teal background, retro anime keyframe aesthetic, no text
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Muted desaturated palette is what sells the era; saturated colors read modern
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts character Case 361 by @oggii_0 (CC0 repo)
+
+## 16-pose dance combat reference sheet · 16 姿势舞斗参考表
+
+- ID: `anime-dance-combat-sheet-001` · Status: verified · Aspect: 1:1
+
+![16-pose dance combat reference sheet](../../../images/image/anime-action/anime-dance-combat-sheet-001.jpg)
+
+```
+Pose reference sheet, 4x4 grid of 16 panels, same young adult female dancer in every panel — black high ponytail, white cropped athletic top, baggy purple jogger pants, white chunky sneakers, purple wristbands — each panel a different hip-hop dance and combat-ready pose, full-body framing, clean even studio lighting, plain light grey seamless backdrop, thin black panel borders, no text, no numbers
+```
+
+- ✅ Tested: gpt-image-2 via Kolbo, 8 credits, pass (2026-12-29)
+- ⚠️ Numbers and captions garble in grids — ask for no text and label in post
+- ⚠️ Same outfit description repeated locks identity across panels
+
+Source: Adapted from Evolink-AI/awesome-gpt-image-2-API-Prompts poster Case 133 by @ExquisitMe (CC0 repo)
